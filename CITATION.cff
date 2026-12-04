@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Post-hoc Epistemic Uncertainty for Vision–Language–Action Policies: code"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/post-hoc-vla-uncertainty/post-hoc-vla-uncertainty"
+version: "1.0"
+authors:
+  - family-names: Keller
+    given-names: Johannes
+    affiliation: "Innovation Center Computer Assisted Surgery (ICCAS), Leipzig University"
+  - family-names: Bloße
+    given-names: Albrecht M.
+    affiliation: "Innovation Center Computer Assisted Surgery (ICCAS), Leipzig University"
+  - family-names: Lindenmeyer
+    given-names: Adrian
+    affiliation: "Innovation Center Computer Assisted Surgery (ICCAS), Leipzig University"
+  - family-names: Neumuth
+    given-names: Thomas
+    affiliation: "Innovation Center Computer Assisted Surgery (ICCAS), Leipzig University"
+  - family-names: Schneider
+    given-names: Daniel
+    affiliation: "Innovation Center Computer Assisted Surgery (ICCAS), Leipzig University"
